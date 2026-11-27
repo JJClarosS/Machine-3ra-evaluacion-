@@ -1,0 +1,11 @@
+Modelo,Semilla,MAE,R2
+MLP,0,0.3555,0.7906
+HistGradientBoosting,0,0.3097,0.8369
+MLP,1,0.3607,0.784
+HistGradientBoosting,1,0.3107,0.8333
+MLP,2,0.3502,0.7938
+HistGradientBoosting,2,0.3106,0.8356
+MLP,3,0.3703,0.7794
+HistGradientBoosting,3,0.3094,0.8362
+MLP,4,0.3809,0.7638
+HistGradientBoosting,4,0.3106,0.8335

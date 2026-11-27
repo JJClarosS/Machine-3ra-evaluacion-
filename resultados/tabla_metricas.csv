@@ -1,0 +1,5 @@
+Modelo,MAE,RMSE,R2,Tiempo de entrenamiento (s),MAE (US$),¿Cumple criterios?
+Ridge,0.5345,0.7476,0.5735,0.124,53452.0,No
+Random Forest,0.3281,0.5059,0.8047,18.2588,32808.0,Sí
+HistGradientBoosting,0.312,0.4662,0.8342,0.2826,31199.0,Sí
+MLP,0.3548,0.5266,0.7884,2.619,35476.0,Sí

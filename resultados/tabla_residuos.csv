@@ -1,0 +1,5 @@
+Modelo,Sesgo (media residuo),Desv. estándar,% con |error| > 1.0
+Ridge,0.004,0.748,11.628
+Random Forest,-0.014,0.506,6.032
+HistGradientBoosting,-0.008,0.466,5.184
+MLP,0.019,0.526,6.395
